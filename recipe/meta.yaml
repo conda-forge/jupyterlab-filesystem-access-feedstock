@@ -1,13 +1,13 @@
 {% set name = "jupyterlab-filesystem-access" %}
-{% set version = "0.7.0" %}
+{% set version = "0.8.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: c4334361df9bc7ff415eb9e21bf655344e73ca58aa7a7330eb3b8087dcd05994
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 39126e851c3a1ca52e6aa5e11e8853a57d6229eaae1b50b549a6cc6f9da3cd18
 
 build:
   noarch: python
@@ -18,7 +18,7 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
-    - jupyterlab
+    - jupyter-builder >=1.2.0,<2
     - hatchling >=1.5.0
     - hatch-jupyter-builder >=0.5
     - hatch-nodejs-version >=0.3.2
