@@ -18,7 +18,7 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
-    - jupyterlab
+    - jupyter-builder >=1.2.0,<2
     - hatchling >=1.5.0
     - hatch-jupyter-builder >=0.5
     - hatch-nodejs-version >=0.3.2
